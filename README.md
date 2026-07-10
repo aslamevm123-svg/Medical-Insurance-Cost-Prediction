@@ -21,3 +21,10 @@ This project predicts medical insurance charges using Machine Learning.
 - R² Score: 0.7833
 - MAE: 4186.51
 - MSE: 33635210.43
+  
+##Project Features
+
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Model Training
+- Model Evaluation
